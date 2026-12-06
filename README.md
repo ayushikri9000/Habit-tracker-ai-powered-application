@@ -1,6 +1,6 @@
 # Habit Tracker (MERN)
 
-React (Vite) + Bootstrap 5 frontend, Express + MongoDB (Mongoose) backend. No auth: it is a single-user app (see "Notes").
+React (Vite) + Bootstrap 5 frontend, Express + MongoDB (Mongoose) backend. No auth: it is a single-user app .
 
 ## Run it
 
@@ -45,6 +45,3 @@ The brief was cut off at "Also implement appropriate endpoints for…", so the t
 - **Weekly habits** count once per Monday-Sunday week; the streak is consecutive weeks. A streak stays alive until the current day/week ends.
 - **Dashboard "overall completion"** = all completions / all expected completions since each habit's start date. "Today" percentage is shown in the ring.
 
-## Notes
-
-- Authentication (bcrypt/JWT) was marked "if implemented", so I left it out and did not add unused dependencies. Habits are shared by whoever uses the server, so do not expose it publicly as is.
